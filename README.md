@@ -1,2 +1,2 @@
 # repo_prueba
-Repo de Prueba
+Este readme es para entender el uso de github 
